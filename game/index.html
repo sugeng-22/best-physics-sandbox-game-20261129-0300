@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Lab — Physics Sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="toolbar">
+    <h1 id="game-title">EMBERFALL LAB</h1>
+    <p id="game-subtitle">a physics sandbox toybox</p>
+
+    <h2 class="panel-label">Materials</h2>
+    <div id="material-palette"></div>
+
+    <h2 class="panel-label">Brush</h2>
+    <div id="brush-row">
+      <input id="brush-size" type="range" min="1" max="26" value="7">
+      <span id="brush-size-readout">7</span>
+    </div>
+
+    <h2 class="panel-label">Tools</h2>
+    <div id="tool-row">
+      <button id="tool-paint" class="tool-button selected" data-tool="paint">Brush</button>
+      <button id="tool-erase" class="tool-button" data-tool="erase">Eraser</button>
+      <button id="tool-box" class="tool-button" data-tool="box">Box</button>
+      <button id="tool-ball" class="tool-button" data-tool="ball">Ball</button>
+      <button id="tool-bomb" class="tool-button" data-tool="bomb">Bomb</button>
+    </div>
+
+    <h2 class="panel-label">Demo scenes</h2>
+    <div id="scene-row">
+      <button id="scene-volcano" class="scene-button" data-scene="volcano">Volcano</button>
+      <button id="scene-aquarium" class="scene-button" data-scene="aquarium">Aquarium</button>
+      <button id="scene-tower" class="scene-button" data-scene="tower">Tower Fall</button>
+      <button id="scene-fireworks" class="scene-button" data-scene="fireworks">Fireworks</button>
+    </div>
+
+    <h2 class="panel-label">Simulation</h2>
+    <div id="sim-row">
+      <button id="sim-pause">Pause</button>
+      <button id="sim-clear">Clear</button>
+      <button id="sim-sound">Sound: off</button>
+    </div>
+
+    <p id="stats-line">particles 0 · bodies 0 · 60 fps</p>
+    <p id="hint-line">Draw with the mouse. Keys 1-9 pick a material, [ and ] resize the brush, Space pauses, C clears. Tip: lava melts ice, water turns lava to stone, and gunpowder sheds are a bad idea next to volcanoes.</p>
+  </aside>
+
+  <main id="stage">
+    <canvas id="world-canvas" width="1160" height="700"></canvas>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
